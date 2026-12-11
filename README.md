@@ -1,5 +1,5 @@
 # hp-government-schools-dashboard
 
-Public, read-only Himachal Pradesh government schools dashboard, hosted with GitHub Pages.
+Public, read-only Himachal Pradesh government schools dashboard.
 
-The dashboard data is embedded in `index.html`. To publish revised data, update that file and push the change to `main`; the public page then updates from the repository. School contact details are visible to anyone.
+To publish it, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. The dashboard data is embedded in `index.html`; pushing a revised file to `main` updates the page. School contact details are visible to anyone.
